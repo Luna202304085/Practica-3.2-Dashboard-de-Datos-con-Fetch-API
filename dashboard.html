@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard de Usuarios</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <h1>Dashboard de Usuarios</h1>
+    <div id="estado" class="estado-info">Presiona “Cargar Usuarios” para comenzar</div>
+  </header>
+
+  <main class="principal">
+    <section id="controles" class="controles">
+      <input type="search" id="busqueda" placeholder="Buscar usuario...">
+      <button id="btnCargar">Cargar Usuarios</button>
+      <button id="btnLimpiar">Limpiar</button>
+    </section>
+
+    <div id="spinner" hidden class="spinner">
+      <p>⏳ Cargando datos...</p>
+    </div>
+
+    <section id="contenedor-usuarios" class="grid-usuarios"></section>
+  </main>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>

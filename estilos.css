@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+  min-height: 100vh;
+  color: #1e293b;
+  padding: 30px 20px;
+}
+
+.encabezado {
+  max-width: 1100px;
+  margin: 0 auto 25px auto;
+  text-align: center;
+}
+
+.encabezado h1 {
+  color: #1f3864;
+  margin-bottom: 15px;
+}
+
+#estado {
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-weight: bold;
+  display: inline-block;
+  min-width: 280px;
+}
+
+.estado-info {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.estado-ok {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.estado-error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.principal {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+  justify-content: center;
+}
+
+.controles input {
+  width: 320px;
+  max-width: 100%;
+  padding: 12px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+}
+
+.controles input:focus {
+  border-color: #2e5fa3;
+}
+
+.controles button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #2e5fa3;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.controles button:hover {
+  background: #1f3864;
+}
+
+.spinner {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.grid-usuarios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta-usuario {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.10);
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s ease;
+}
+
+.tarjeta-usuario:hover {
+  transform: translateY(-4px);
+}
+
+.tarjeta-usuario h3 {
+  color: #1f3864;
+  margin-bottom: 10px;
+}
+
+.tarjeta-usuario p {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.btn-posts {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #e8a020;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-posts:hover {
+  background: #c98200;
+}
+
+.posts-container {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.posts-container p {
+  margin-bottom: 10px;
+}
